@@ -1,12 +1,4 @@
-/* Page main */
-header {
-    margin: 200px 0px 60px 0px;
-}
-
-nav {
-    margin: 80px;
-}
-
+/* Main page of the Blog */
 body {
     background-color: #272727;
     color: white;
@@ -17,35 +9,147 @@ body {
     text-align: center;
 }
 
-.theme-blog {
+.name-blog {
+    font-size: 65px;
+    margin: 150px 0px 60px 0px;
+    text-align: center;
+}
+
+.blog-description {
+    font-size: 32px;
+    margin: 0 auto;
+    max-width: 980px;
+}
+
+.blogs-content {
+    text-align: center;
+}
+
+.blog-category {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.category-blog {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.category-blog:hover {
+    color: #7C5C40;
+}
+
+.blogs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.blog {
     background-color: #7C5C40;
-    border-radius: 10px;
-    display: inline-block;
-    margin: 0 15px 50px 15px;
-    padding: 10px;
-    width: 280px;
-    height: 500px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    padding: 15px;
     text-align: left;
-    vertical-align: top;
 }
 
-.theme-blog img {
-    margin: 0 43px 0 43px;
-    position: relative;
+.blog img {
+    display: block;
+    margin: 0.5rem auto 1rem auto;
+    max-width: 100%;
+    height: auto;
 }
 
-.detail-blog {
+.blog-name {
+    margin: 10px 0;
+    text-align: left;
+}
+
+.blog-preview {
+    margin: 0 0 20px 0;
+    text-align: left;
+}
+
+.blog-detail {
+    align-self: center;
     background-color: #2F241B;
     border: none;
     color: white;
-    font-size: 15px;
-    font-weight: 700;
-    padding: 16px;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: auto;
+    padding: 10px;
+    text-decoration: none;
 }
 
 .form {
+    font-size: 40px;
+    margin: 0 auto;
+    max-width: 550px;
+}
+
+.form-blog {
     background-color: #7C5C40;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0 auto;
     padding: 40px;
+    position: relative;
+    top: 100px;
+}
+
+.form-fields {
+    align-items: center;
+    display: grid;
+    grid-template-columns: max-content 250px;
+    gap: 15px 15px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.information-data {
+    font-family: Afacad;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.information-input {
+    border: 2px solid #A6A6A6;
+    box-sizing: border-box;
+    font-family: Afacad;
+    font-size: 20px;
+    padding: 10px 12px;
+    width: 100%;
+}
+
+.suscribe-blog {
+    align-items: center;
+    background-color: #2F241B;
+    border: none;
+    color: white;
+    font-family: Afacad;
+    font-size: 20px;
+    font-weight: 600;
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin: 20px auto 0 auto;
+    padding: 12px 30px;
+    width: fit-content;
 }
 
 .keyword-coffee {
@@ -56,26 +160,6 @@ body {
     margin: 120px;
     padding: 40px;
 }
-
-.button {
-    background-color: #2F241B;
-    border: none;
-    border-radius: 6px;
-    color: white;
-    font-size: 20px;
-    margin: 20px;
-    padding: 10px;
-}
-
-a {
-    color: white;
-    text-decoration: none;
-}
-
-a:hover {
-    color: #7C5C40;
-}
-
 
 /* Type Coffee Page */
 .type-coffee {
