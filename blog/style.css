@@ -182,14 +182,12 @@ body {
     margin: 0 auto;
     max-width: 400px;
     width: 100%;
-    padding: 10px;
+    padding: 20px;
     text-align: left;
 }
 
 .content-blog {
     color: white;
-    position: relative;
-    left: 10px;
     text-decoration: none;
 }
 
