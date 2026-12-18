@@ -22,6 +22,7 @@ body {
 }
 
 .blogs-content {
+    padding: 30px 10px 10px 10px;
     text-align: center;
 }
 
@@ -33,6 +34,7 @@ body {
     justify-content: center;
     margin: 0 auto;
     max-width: 1000px;
+    padding: 30px;
 }
 
 .category-blog {
@@ -65,10 +67,15 @@ body {
     text-align: left;
 }
 
-.blog img {
+.keyword-coffee {
+    color: #7C5C40;
+}
+
+.blog-img {
     display: block;
     margin: 0.5rem auto 1rem auto;
-    max-width: 100%;
+    max-width: 200px;
+    width: 100%;
     height: auto;
 }
 
@@ -152,48 +159,53 @@ body {
     width: fit-content;
 }
 
-.keyword-coffee {
-    color: #7C5C40;
-}
-
-.back {
-    margin: 120px;
-    padding: 40px;
-}
-
-/* Type Coffee Page */
-.type-coffee {
-    margin: 100px 0px 60px 0px;
-}
-
-.list {
-    background-color: #2F241B;
-    border: none;
-    color: white;
-    font-size: 15px;
-    font-weight: 700;
-    padding: 16px;
-}
-
-.type-coffee-content {
-    background-color: #7C5C40;
-    border-radius: 10px;
-    display: inline-block;
-    width: 300px;
-    height: 580px;
-    margin: 0px 0px 30px 0px;
-    padding: 10px;
-}
-
-.text-coffee {
-    margin-left: auto;
-    margin-right: auto;
-    width: 600px;
+/* Blogs content */
+.back-home {
+    display: block;
+    padding: 50px;
+    width: fit-content;
     text-align: left;
 }
 
-.important-word {
+.back {
+    color: white;
+    text-decoration: none;
+}
+
+.blog-title {
+    padding: 0px 30px 10px 30px;
+}
+
+.content-table {
+    background-color: #161616;
+    border: 2px solid #797979;
+    margin: 0 auto;
+    max-width: 400px;
+    width: 100%;
+    padding: 10px;
+    text-align: left;
+}
+
+.content-blog {
+    color: white;
+    position: relative;
+    left: 10px;
+    text-decoration: none;
+}
+
+.content-blog:hover {
     color: #7C5C40;
+}
+
+.blog-content {
+    padding: 0px 50px 50px 50px;
+}
+
+.content-coffee {
+    margin: 0 auto;
+    max-width: 620px;
+    width: 100%;
+    text-align: left;
 }
 
 /* Grans Coffee Page */
